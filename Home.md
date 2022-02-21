@@ -13,7 +13,7 @@
 > 데이터베이스 내에 한글이 저장되지 않는 문제로 인해 발생하는 것을 확인했다.<br/>
 > 데이터베이스 생성 시 다음의 사진과 같이 **'조합' 값을 utf8mb4_unicode_ci 또는 utf8mb4_general_ci로 변경**하여 생성하는 것으로 문제를 해결할 수 있었다.
 >
->     ![image](https://user-images.githubusercontent.com/66625672/154971461-c37a2c7b-15b2-4923-a72b-a89526dadf9b.png)
+> ![image](https://user-images.githubusercontent.com/66625672/154971461-c37a2c7b-15b2-4923-a72b-a89526dadf9b.png)
 >
 
 
