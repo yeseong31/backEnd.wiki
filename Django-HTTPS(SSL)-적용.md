@@ -19,22 +19,22 @@
 #### 1. 먼저 key 파일을 생성한다.
 * cmd에는 openssl 명령어가 없어 **Git Bash**에서 진행했다.
 * 프로젝트의 최상위 디렉터리에서 아래의 명령어를 입력한다.
-  
+<br/>
   `openssl genrsa 1024 > kodeal.key`
  
 #### 2. 해당 key 파일을 가지고 crt 파일을 생성한다.
-  
+<br/>  
   `openssl req -new -x509 -nodes -sha256 -days 265 -key kodeal.key > kodeal.crt`
 
 #### 3. 생성한 key 파일과 crt 파일을 .gitignore에 추가한다.
-  
+<br/>  
   ![image](https://user-images.githubusercontent.com/66625672/155714946-5e75e4c8-8c35-4e98-bfd2-9465499fc717.png)
 
 ***
 
 ## Django 설정
 #### 1. django-sslserver 설치
-  
+<br/>  
   `pip install django-sslserver`
 
 #### 2. settings.py 설정
@@ -42,7 +42,7 @@
 
 #### 3. 서버 실행
 * 앞서 생성한 key 파일과 crt 파일을 이용하여 서버를 실행한다.
-  
+<br/>  
   `python manage.py runsslserver 8001 --certificate kodeal.crt --key kodeal.key`
 
 * 기존의 8000 포트는 서버 연결이 제대로 되지 않을 수 있으므로 8001 등 다른 포트로 연결한다.
