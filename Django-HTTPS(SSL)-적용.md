@@ -23,7 +23,7 @@
   `openssl genrsa 1024 > kodeal.key`
  
 #### 2. 해당 key 파일을 가지고 crt 파일을 생성한다.
-<br/>  
+<br/>
   `openssl req -new -x509 -nodes -sha256 -days 265 -key kodeal.key > kodeal.crt`
 
 #### 3. 생성한 key 파일과 crt 파일을 .gitignore에 추가한다.
