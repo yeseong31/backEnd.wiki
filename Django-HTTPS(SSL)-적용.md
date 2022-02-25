@@ -14,7 +14,6 @@
 ### 1. 먼저 key 파일을 생성한다.
 * cmd에는 openssl 명령어가 없어 **Git Bash**에서 진행했다.
 * 프로젝트의 최상위 디렉터리에서 아래의 명령어를 입력한다.
->
 >     openssl genrsa 1024 > kodeal.key 
 
 ### 2. 해당 key 파일을 가지고 crt 파일을 생성한다.
