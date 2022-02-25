@@ -12,7 +12,7 @@
 
 ## 인증서 생성
 1. 먼저 key 파일을 생성한다.
->    openssl genrsa 1024 > kodeal.key
+>     openssl genrsa 1024 > kodeal.key
 > 
 
   
