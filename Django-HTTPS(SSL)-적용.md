@@ -20,6 +20,6 @@
 >     openssl req -new -x509 -nodes -sha256 -days 265 -key kodeal.key > kodeal.crt
 
 ### 3. 생성한 key 파일과 crt 파일을 .gitignore에 추가한다.
->     ![image](https://user-images.githubusercontent.com/66625672/155714946-5e75e4c8-8c35-4e98-bfd2-9465499fc717.png)
+![image](https://user-images.githubusercontent.com/66625672/155714946-5e75e4c8-8c35-4e98-bfd2-9465499fc717.png)
 
   
