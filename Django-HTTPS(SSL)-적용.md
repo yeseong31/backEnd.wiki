@@ -11,13 +11,13 @@
 * 본 프로젝트에서는 _SSL 인증서를 직접 생성하는 방법_ 을 선택하여 진행했다.
 
 ## 인증서 생성
-#### 1. 먼저 key 파일을 생성한다.
+### 1. 먼저 key 파일을 생성한다.
 * cmd에는 openssl 명령어가 없어 **Git Bash**에서 진행했다.
 * 프로젝트의 최상위 디렉터리에서 아래의 명령어를 입력한다.
 >
 >     openssl genrsa 1024 > kodeal.key 
 
-2. 해당 key 파일을 가지고 crt 파일을 생성한다.
+### 2. 해당 key 파일을 가지고 crt 파일을 생성한다.
 > 
 >     openssl req -new -x509 -nodes -sha256 -days 265 -key kodeal.key > kodeal.crt
 > 
