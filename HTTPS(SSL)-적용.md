@@ -31,7 +31,8 @@
 
 ## Django 설정
 ### 1. django-sslserver 설치
-* 가상환경에 진입한 상태에서 다음의 명령어를 입력한다.
+* 가상환경에 진입한 상태에서 아래의 명령어를 입력한다.
+* 간혹 django-sslserver 버전의 호환 문제로 인해 오류가 발생할 수 있으므로 주의
 
   `pip install django-sslserver`
 
