@@ -12,6 +12,8 @@
 
 ## 인증서 생성
 1. 먼저 key 파일을 생성한다.
+> cmd에서는 openssl 명령어를 사용할 수 없기 때문에<br/>
+> **Git Bash**에 아래의 명령어를 입력하여 진행했다.
 >     openssl genrsa 1024 > kodeal.key
 > 
 
