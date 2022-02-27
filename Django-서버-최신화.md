@@ -38,7 +38,7 @@
 ### 6. 서버 동작 확인
 * 소스 및 패키지 업데이트까지 모두 완료되었다면 서버의 동작을 테스트한다.
 * 테스트를 종료할 때에는 `Ctrl + C`를 누르면 된다.
-* [HTTPS 적용](https://github.com/yeseong31/backEnd/wiki/HTTPS(SSL)-%EC%A0%81%EC%9A%A9) 이후 서버 실행 명령어가 달라진 점에 유의할 것
+* [HTTPS 적용](https://github.com/yeseong31/backEnd/wiki/HTTPS-%EB%B0%8F-SSL-%EC%A0%81%EC%9A%A9) 이후 서버 실행 명령어가 달라진 점에 유의할 것
 > 기존
 > ```
 > python3 manage.py runserver 0.0.0.0:8000
