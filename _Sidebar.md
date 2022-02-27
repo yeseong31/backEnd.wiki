@@ -1,4 +1,4 @@
-# [🏠 Home](https://github.com/kodeal/backEnd/wiki)
+# [🏠 Home](https://github.com/yeseong31/backEnd/wiki)
 
 # 🛠️ 개발 일지
 * [Django 서버 최신화](https://github.com/yeseong31/backEnd/wiki/Django-%EC%84%9C%EB%B2%84-%EC%B5%9C%EC%8B%A0%ED%99%94)
