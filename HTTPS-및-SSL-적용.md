@@ -86,6 +86,6 @@
 - 이 문제를 해결하기 위해서는 시스템이 우리가 사용하는 SSL 인증서를 **_신뢰할 수 있도록_** 해야 한다.
 
 - 참고 사이트<br/>
-[python으로 SSL/TLS 사용시 인증서 오류와 대처법
+  - [python으로 SSL/TLS 사용시 인증서 오류와 대처법
 ](https://lovian.tistory.com/entry/python%EC%9C%BC%EB%A1%9C-SSLTLS-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EC%9D%B4%EC%8A%88)<br/>
-[파이썬에서 CERTIFICATE_VERIFY_FAILED 에러가 발생하는 경우](https://devlog.jwgo.kr/2018/04/13/how-to-unverified-ssl-in-django/)
+  - [파이썬에서 CERTIFICATE_VERIFY_FAILED 에러가 발생하는 경우](https://devlog.jwgo.kr/2018/04/13/how-to-unverified-ssl-in-django/)
