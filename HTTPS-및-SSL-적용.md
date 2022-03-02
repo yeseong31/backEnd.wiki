@@ -17,14 +17,14 @@
 * 프로젝트의 최상위 디렉터리에서 아래의 명령어를 입력한다.
 
   ```
-  openssl genrsa 1024 > kodeal.key
+  openssl genrsa 2048 > kodeal.key
   ```
  
 ### 2. crt 파일 생성
 * 앞에서 생성한 key 파일을 가지고 crt 파일을 생성한다.
 
   ```
-  openssl req -new -x509 -nodes -sha256 -days 265 -key kodeal.key > kodeal.crt
+  openssl req -new -x509 -nodes -sha256 -days 365 -key kodeal.key > kodeal.crt
   ```
 
 ***
