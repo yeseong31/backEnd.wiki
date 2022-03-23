@@ -23,6 +23,7 @@
 * root 계정으로는 로컬로 설정되어 있었고, **내 정보**는 **% 표시**, 즉 localhost를 제외한 모든 IP로 설정되어 있었다.
 
 * 뭐가 문제지...
+  * 참고: https://zetawiki.com/wiki/MySQL_ERROR_2003_(HY000):_Can%27t_connect_to_MySQL_server_on
 
 
 
