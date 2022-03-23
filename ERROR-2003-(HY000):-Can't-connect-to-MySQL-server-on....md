@@ -20,7 +20,7 @@
 
   ![image](https://user-images.githubusercontent.com/66625672/159717260-89d397fe-0d59-46cd-bfb8-0deb323d3f63.png)
 
-* root 계정으로는 로컬로만 동작하지만, **내 정보**는 **% 표시**가 있는 것으로 보아 localhost를 제외한 모든 IP로 설정되어 있었다.
+* root 계정으로는 로컬로 설정되어 있었고, **내 정보**는 **% 표시**, 즉 localhost를 제외한 모든 IP로 설정되어 있었다.
 
 * 뭐가 문제지...
 
