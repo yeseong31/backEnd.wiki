@@ -28,6 +28,6 @@
 * 뭐가 문제지...
   - 참고1: https://zetawiki.com/wiki/MySQL_ERROR_2003_(HY000):_Can%27t_connect_to_MySQL_server_on
   - 참고2: [MySQL 외부 접속 불가능 현상 해결 방법 (접근 권한)](https://veneas.tistory.com/entry/MySQL-MySQL-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80%EB%8A%A5-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C)
-
+  - 참고3: [일반적인 오류를 해결하는 유용한 정보들](https://blog.naver.com/islove8587/221970366883)
 
 
