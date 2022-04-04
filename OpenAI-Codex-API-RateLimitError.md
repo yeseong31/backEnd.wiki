@@ -12,11 +12,11 @@
 
 * 해당 계정으로 [OpenAI API](https://beta.openai.com/overview)의 [Playground](https://beta.openai.com/playground)에 접속하여 테스트 해 봤지만, Django 프로젝트와 마찬가지로 계정 사용 만료 문구가 출력되었다.
 
-  ![image](https://user-images.githubusercontent.com/66625672/161546654-82b050c8-371a-46b8-bc07-de319594238f.png)
+  <img width="700" alt="image" src="https://user-images.githubusercontent.com/66625672/161546654-82b050c8-371a-46b8-bc07-de319594238f.png">
 
 * API 사용에 따른 요금을 확인한 결과, 아직 사용 가능한 요금이 많이 남아 있었지만 **Grant 1** 항목을 확인해 보면 권한이 4월 1일자로 이미 만료되었음을 알 수 있었다.
 
-  ![image](https://user-images.githubusercontent.com/66625672/161547052-972ec427-7bed-4438-9964-2c280b120c0a.png)
+  <img width="700" alt="image" src="https://user-images.githubusercontent.com/66625672/161547052-972ec427-7bed-4438-9964-2c280b120c0a.png">
 
 * 확인 결과, API를 이용하여 30만 토큰을 사용하거나 계정 생성으로부터 3개월이 지나면 자동으로 권한이 만료된다고 나와 있었다.
 
