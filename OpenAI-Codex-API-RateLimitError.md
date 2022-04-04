@@ -6,7 +6,7 @@
   openai.error.RateLimitError: you exceeded your current quota, please check your plan and billing details
   ```
 
-  <img width="600" alt="image" src="https://user-images.githubusercontent.com/66625672/161545253-3d814676-f993-465f-9b96-f44c84856283.png">
+  <img width="680" alt="image" src="https://user-images.githubusercontent.com/66625672/161547647-39121e1b-0928-41a5-8305-8f4dc262427a.png">
 
 * 지금까지 OpenAI Codex를 사용하는 과정에서 발생한 [에러](https://github.com/yeseong31/backEnd/wiki/OpenAI-Codex-Engine-Not-Found)들은 사용 방법이나 Secret Key의 잘못된 사용 때문이었지만, 이번 에러는 API 사용에 대한 권한이 만료되어 발생한 문제로 보였다.
 
