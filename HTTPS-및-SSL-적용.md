@@ -91,3 +91,9 @@
   - [python으로 SSL/TLS 사용시 인증서 오류와 대처법
 ](https://lovian.tistory.com/entry/python%EC%9C%BC%EB%A1%9C-SSLTLS-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EC%9D%B4%EC%8A%88)<br/>
   - [파이썬에서 CERTIFICATE_VERIFY_FAILED 에러가 발생하는 경우](https://devlog.jwgo.kr/2018/04/13/how-to-unverified-ssl-in-django/)
+
+***
+
+# 해결
+
+- 기존의 SSL 인증서는 해당 문제를 해결하는 데 많은 제약이 있어 팀원의 도움으로 백엔드 서버 도메인을 직접 발급받고 NGINX와 Let's Encrypt SSL을 적용하여 기존의 SSL 인증서 적용에 대한 문제를 수정했다.
