@@ -1,6 +1,6 @@
 ## 문제
 
-* Django 프로젝트를 실행한 뒤 Codex로부터 답변을 얻기 위해 질문을 입력으로 주었는데 다음의 에러 문구가 출력되었다.
+* Django 프로젝트를 실행한 뒤 Codex에게 질문을 입력으로 주었는데 다음의 에러 문구가 출력되었다.
 
   ```
   openai.error.RateLimitError: you exceeded your current quota, please check your plan and billing details
@@ -8,4 +8,13 @@
 
   <img width="600" alt="image" src="https://user-images.githubusercontent.com/66625672/161545253-3d814676-f993-465f-9b96-f44c84856283.png">
 
-* 
+* 지금까지 OpenAI Codex를 사용하는 과정에서 발생한 [에러](https://github.com/yeseong31/backEnd/wiki/OpenAI-Codex-Engine-Not-Found)들은 사용 방법이나 Secret Key의 잘못된 사용 때문이었지만, 이번 에러는 API 사용에 대한 권한이 만료되어 발생한 문제로 보였다.
+
+* 해당 계정으로 [OpenAI API](https://beta.openai.com/overview)의 [Playground](https://beta.openai.com/playground)에 접속하여 테스트 해 봤지만, Django 프로젝트와 마찬가지로 계정 사용 만료 문구가 출력되었다.
+
+  ![image](https://user-images.githubusercontent.com/66625672/161546654-82b050c8-371a-46b8-bc07-de319594238f.png)
+
+* API 사용에 따른 요금을 확인한 결과, 아직 사용 가능한 요금이 많이 남아 있었지만 **Grant1** 항목에 대해 4월 1일자로 만료되었음을 알 수 있었다.
+
+  ![image](https://user-images.githubusercontent.com/66625672/161547052-972ec427-7bed-4438-9964-2c280b120c0a.png)
+
