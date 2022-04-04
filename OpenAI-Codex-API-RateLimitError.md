@@ -18,3 +18,6 @@
 
   ![image](https://user-images.githubusercontent.com/66625672/161547052-972ec427-7bed-4438-9964-2c280b120c0a.png)
 
+* 무료 평가판에 대한 사용일이 만료되어 발생한 문제라는 생각이 들어 유료 결제를 시도했지만, 우리나라에서는 아직 결제가 불가능했다.
+
+  <img width="600" alt="image" src="https://user-images.githubusercontent.com/66625672/161549218-bf5e0002-7e61-4dd6-aa5e-62072d2744a9.png">
