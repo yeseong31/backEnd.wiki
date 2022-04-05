@@ -10,3 +10,4 @@
 * [OpenAI Codex Engine Not Found](https://github.com/yeseong31/backEnd/wiki/OpenAI-Codex-Engine-not-Found)
 * [SSL 적용 시 httpie 동작 문제](https://github.com/yeseong31/backEnd/wiki/HTTPS-%EB%B0%8F-SSL-%EC%A0%81%EC%9A%A9#ssl-%EC%A0%81%EC%9A%A9-%EC%8B%9C-%EB%AC%B8%EC%A0%9C)
 * [OpenAI Codex API RateLimitError](https://github.com/yeseong31/backEnd/wiki/OpenAI-Codex-API-RateLimitError)
+* [QnA 페이지 LookupError](https://github.com/yeseong31/backEnd/wiki/QnA-페이지-LookupError)
